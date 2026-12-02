@@ -1,0 +1,26 @@
+{
+  "name": "Spark Education - SPARKLE Toán 6",
+  "short_name": "SPARKLE Toán 6",
+  "description": "Hệ thống bài giảng Toán 6, Practice Room Realtime và Phòng Trò Chơi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08140C",
+  "theme_color": "#0A2635",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
