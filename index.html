@@ -9044,6 +9044,15 @@ ALTER TABLE public.practice_rooms ADD CONSTRAINT practice_rooms_room_number_chec
       <span>Hôm nay</span>
     </div>
   </aside>
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker
+        .register('./service-worker.js', { scope: './' })
+        .catch((err) => console.warn('SW đăng ký thất bại:', err));
+    });
+  }
+</script>
 
 </body>
 
